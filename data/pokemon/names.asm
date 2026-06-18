@@ -218,7 +218,7 @@ PokemonNames::
 	db "KAZAPPELIN"
 	db "COINPUR@@@"
 	db "LUXWAN@@@@"
-	db "STROMEN@@"
+	db "STROMEN@@@"
 	db "PHANDARIN@"
 	db "PUPPERON@@"
 	db "REMORAID@@"
