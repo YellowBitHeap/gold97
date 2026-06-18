@@ -198,7 +198,7 @@ PokemonNames::
 	db "UMBREON@@@"
 	db "MURKROW@@@"
 	db "SLOWKING@@"
-	db "VULPVIII@@@"
+	db "VULPVIII@@"
 	db "UNOWN@@@@@"
 	db "BIPULLA@@@"
 	db "GIRAFARIG@"
